@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>Reservation Hotel Room</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Reservation Hotel Room</h1>
+    <hr />
+    <form action="" method="post">
+      <fieldset>
+        <legend><strong>Personal Data</strong></legend>
+        <table>
+          <tr><td>Name</td><td><input type="text" name="name" /></td></tr>
+          <tr><td>Gender</td><td><input type="text" name="gender" /></td></tr>
+          <tr><td>Email Address</td><td><input type="text" name="email" /></td></tr>
+          <tr><td>Telp Number</td><td><input type="text" name="telp" /></td></tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Reservation Room Form</strong></legend>
+        <table>
+          <tr><td>Reservator Name</td><td><input type="text" name="reservator" /></td></tr>
+          <tr><td>Booking Date</td><td><input type="text" name="bookingdate" /></td></tr>
+          <tr>
+            <td>Room Type</td>
+            <td>
+              <select name="roomtype">
+                <option>Deluxe</option>
+                <option>Superior</option>
+                <option>Standard</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Bed Type</td>
+            <td>
+              <input type="radio" name="bed" value="Single" /> Single&#160;
+              <input type="radio" name="bed" value="Double" /> Double
+            </td>
+          </tr>
+          <tr>
+            <td>Breakfast</td>
+            <td>
+              <input type="radio" name="breakfast" value="With" /> With Breakfast&#160;
+              <input type="radio" name="breakfast" value="Without" /> Without Breakfast
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Payment</strong></legend>
+        <table>
+          <tr><td>Check-in Date</td><td><input type="text" name="checkin" /></td></tr>
+          <tr><td>Check-out Date</td><td><input type="text" name="checkout" /></td></tr>
+          <tr>
+            <td>Payment Method</td>
+            <td>
+              <select name="payment">
+                <option>Cash</option>
+                <option>Debit</option>
+                <option>Credit Card</option>
+              </select>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <div class="submit-area">
+        <input type="submit" value="Submit Reservation" />
+      </div>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80')
+    no-repeat center center fixed;
+  background-size: cover;
+  color: #3b3b3b;
+}
+
+.container {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 45px 55px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #7b5e2d;
+  text-align: center;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+hr {
+  width: 65%;
+  border: none;
+  height: 2px;
+  background: #bfa574;
+  margin: 0 auto 35px auto;
+}
+
+fieldset {
+  border: 1px solid rgba(200, 170, 100, 0.3);
+  border-radius: 18px;
+  padding: 25px 35px;
+  margin-bottom: 30px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+legend {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: #7b5e2d;
+  font-weight: 600;
+  padding: 0 10px;
+  margin-left: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 10px 8px;
+  vertical-align: middle;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+fieldset td:first-child {
+  width: 35%;
+  text-align: right;
+  padding-right: 25px;
+  font-weight: 500;
+  color: #444;
+}
+
+fieldset td:last-child {
+  width: 65%;
+}
+
+input[type="text"],
+select {
+  width: 95%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #a37c40;
+  box-shadow: 0 0 6px rgba(163, 124, 64, 0.3);
+  outline: none;
+}
+
+input[type="radio"] {
+  accent-color: #a37c40;
+}
+
+.submit-area {
+  text-align: center;
+  margin-top: 35px;
+}
+
+input[type="submit"] {
+  background: linear-gradient(90deg, #a37c40, #d4b270);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 13px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(163, 124, 64, 0.3);
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(90deg, #8f6b36, #c6a85d);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(163, 124, 64, 0.4);
+}
+
+fieldset:hover {
+  box-shadow: 0 10px 30px rgba(163, 124, 64, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+legend {
+  position: relative;
+  top: -5px;
+  left: 15px;
+  padding: 0 12px;
+  background-color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #7b5e2d;
+  font-size: 17px;
+  letter-spacing: 0.3px;
+}
+
+legend::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 40px;
+  background-color: #bfa574;
+  margin-top: 4px;
+  border-radius: 2px;
+}
+
